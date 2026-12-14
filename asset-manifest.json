@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/currency-conveter-react/static/css/main.e6ff291f.css",
-    "main.js": "/currency-conveter-react/static/js/main.66ed0b65.js",
-    "static/js/787.97cffe78.chunk.js": "/currency-conveter-react/static/js/787.97cffe78.chunk.js",
-    "static/media/background.jpg": "/currency-conveter-react/static/media/background.48e31e917c5f5f58e484.jpg",
-    "index.html": "/currency-conveter-react/index.html",
-    "main.e6ff291f.css.map": "/currency-conveter-react/static/css/main.e6ff291f.css.map",
-    "main.66ed0b65.js.map": "/currency-conveter-react/static/js/main.66ed0b65.js.map",
-    "787.97cffe78.chunk.js.map": "/currency-conveter-react/static/js/787.97cffe78.chunk.js.map"
+    "main.css": "/currency-converter-react/static/css/main.27c74d2b.css",
+    "main.js": "/currency-converter-react/static/js/main.7cb56299.js",
+    "static/js/787.97cffe78.chunk.js": "/currency-converter-react/static/js/787.97cffe78.chunk.js",
+    "static/media/background.jpg": "/currency-converter-react/static/media/background.48e31e917c5f5f58e484.jpg",
+    "index.html": "/currency-converter-react/index.html",
+    "main.27c74d2b.css.map": "/currency-converter-react/static/css/main.27c74d2b.css.map",
+    "main.7cb56299.js.map": "/currency-converter-react/static/js/main.7cb56299.js.map",
+    "787.97cffe78.chunk.js.map": "/currency-converter-react/static/js/787.97cffe78.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e6ff291f.css",
-    "static/js/main.66ed0b65.js"
+    "static/css/main.27c74d2b.css",
+    "static/js/main.7cb56299.js"
   ]
 }
